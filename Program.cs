@@ -1,12 +1,17 @@
 ﻿namespace SOLID_Practice
 {
-    public class Program
+    class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World! Momen");
-            Console.WriteLine("I am Al Momen here.");
+            var repo = new StudentRepository();
+            var report = new StudentReport();
+            var email = new EmailService();
 
+            repo.AddStudent("Rahim");
+            report.PrintReport("Rahim");
+            email.SendEmail("rahim@example.com", "Welcome to the course!");
         }
     }
+
 }
