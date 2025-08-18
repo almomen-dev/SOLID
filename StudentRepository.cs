@@ -15,23 +15,4 @@ namespace SOLID_Practice
         }
     }
 
-    // 2. Handles reporting
-    public class StudentReport
-    {
-        public void PrintReport(string name)
-        {
-            Console.WriteLine($"Printing report for {name}");
-        }
-    }
-
-    // 3. Handles notifications
-    public class EmailService
-    {
-        public void SendEmail(string email, string message)
-        {
-            Console.WriteLine($"Email sent to {email}: {message}");
-        }
-    }
-
-
 }
