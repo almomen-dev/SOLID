@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 namespace SOLID_Practice
 {
     // 2. Handles reporting
+
     public class StudentReport
     {
         public void PrintReport(string name)
