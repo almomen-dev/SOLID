@@ -6,7 +6,20 @@ using System.Threading.Tasks;
 
 namespace SOLID_Practice
 {
-    internal class rectangle
+   public class Rectangle: shape
     {
+        public double Height {  get; set; }
+        public double Width { get; set; }
+        public Rectangle(double height, double width) 
+        { 
+            Height = height;
+            Width= width; 
+        }
+
+        public override double CalculateArea()
+        {
+            return Height*Width; 
+        }
+
     }
 }

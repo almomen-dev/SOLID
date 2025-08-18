@@ -10,4 +10,5 @@ namespace SOLID_Practice
     {
         public abstract double CalculateArea();
     }
+
 }
