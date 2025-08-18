@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 namespace SOLID_Practice
 {
     // 3. Handles notifications
+
     public class EmailService
     {
         public void SendEmail(string email, string message)
